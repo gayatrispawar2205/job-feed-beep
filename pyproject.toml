@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# Lets a bare `pytest -q` import jobfeed (without this only `python -m pytest` worked).
+pythonpath = ["."]
+testpaths = ["tests"]
